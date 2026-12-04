@@ -8,14 +8,14 @@ GCC<br><hr>
 ## Usage
 1. Make sure you're a Linux <strike>femboy user with unwashed hair</strike>.
 2. Clone the rep
-```sh
+```console
 git clone https://github.com/nerd88/ram_monitor.git
 ```
 3. Compile
-```sh
+```console
 gcc ram.c -o ramviewer
 ```
 4. Run
-```sh
+```console
 ./ramviewer
 ```
