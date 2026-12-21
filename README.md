@@ -1,6 +1,6 @@
 # About the project
 This is a small CLI Linux program that prints out your RAM updating every second. <br>
-Designed for unix-like operating systems (Linux/MacOS)
+Designed for <ins><b>unix-like</b></ins> operating systems (Linux/MacOS)
 
 # Usage
 1. Clone the rep
